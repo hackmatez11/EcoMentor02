@@ -1,43 +1,156 @@
-# Welcome to EcoMentor
+# 🌱 EcoMentor - Gamified Environmental Learning Platform
 
-Follow these steps:
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](package.json)
+[![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](package.json)
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+> A comprehensive gamified environmental learning platform that motivates students to learn sustainability concepts and take real-world environmental action.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## ✨ Key Features
 
-# Step 3: Install the necessary dependencies.
-npm i
+🎮 **Gamification** - EcoPoints, trophies, badges, leaderboards, sound effects
+🤖 **AI-Powered** - Personalized learning paths, MCQ generation, EcoBot assistant
+📝 **Smart Assessments** - Timed MCQ tests with auto-submission and instant scoring
+👥 **Multi-Role System** - Distinct dashboards for Students, Teachers, and Admins
+🌍 **Real Opportunities** - Connect with NGOs and apply for environmental work
+💬 **Community** - Real-time chat and in-app notifications
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## 🚀 Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/hackmatez11/EcoMentor02.git
+cd EcoMentor02
+
+# Install frontend dependencies
+npm install
+
+# Install backend dependencies
+npm run backend:install
+
+# Set up environment variables (see docs/README.md)
+cp backend/.env.example backend/.env
+# Edit backend/.env with your API keys
+
+# Start backend server (Terminal 1)
+npm run backend
+
+# Start frontend dev server (Terminal 2)
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Frontend: http://localhost:5173  
+Backend: http://localhost:5000
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🏗️ Tech Stack
 
-**Use GitHub Codespaces**
+### Frontend
+- **React 18** + TypeScript
+- **ShadCN UI** + Tailwind CSS
+- **React Router** + React Query
+- **Socket.IO Client**
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### Backend
+- **Node.js** + Express
+- **MongoDB Atlas**
+- **Supabase Auth**
+- **Google Gemini AI**
+- **Socket.IO**
+- **Cloudinary**
 
-## What technologies are used for this project?
+## 📁 Project Structure
 
-This project is built with:
+```
+/ecomentor
+├── /frontend          # React application
+│   ├── /src
+│   │   ├── /components
+│   │   ├── /pages
+│   │   ├── /services
+│   │   └── /assets
+│   └── vite.config.ts
+├── /backend           # Node.js API
+│   ├── /controllers
+│   ├── /routes
+│   ├── /models
+│   ├── /services
+│   └── server.js
+└── /docs             # Documentation
+    ├── ProjectOverview.md
+    ├── README.md
+    ├── Viva_Preparation.md
+    ├── Architecture_Diagram.md
+    └── Class_Diagram.md
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 📚 Documentation
+
+Comprehensive documentation available in `/docs`:
+
+- **[ProjectOverview.md](docs/ProjectOverview.md)** - Detailed project overview, objectives, and scope
+- **[README.md](docs/README.md)** - Complete installation guide and API documentation
+- **[Viva_Preparation.md](docs/Viva_Preparation.md)** - Academic defense preparation guide
+- **[Architecture_Diagram.md](docs/Architecture_Diagram.md)** - System architecture explanation
+- **[Class_Diagram.md](docs/Class_Diagram.md)** - Database schema and relationships
+
+## 🔑 Environment Setup
+
+Create `backend/.env` file with:
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+SUPABASE_URL=your_supabase_url
+SUPABASE_ANON_KEY=your_supabase_anon_key
+GEMINI_API_KEY=your_gemini_api_key
+CLOUDINARY_CLOUD_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=your_cloudinary_key
+CLOUDINARY_API_SECRET=your_cloudinary_secret
+JWT_SECRET=your_jwt_secret
+PORT=5000
+FRONTEND_URL=http://localhost:5173
+```
+
+## 🎯 User Roles
+
+### Student
+- Take personalized MCQ tests
+- Earn EcoPoints and unlock trophies
+- Join classrooms via invite codes
+- Apply for NGO opportunities
+- Participate in community chat
+
+### Teacher
+- Create and manage classrooms
+- Generate AI-powered tests
+- Monitor student progress
+- Access class analytics
+- Review submissions
+
+### Admin
+- Platform-wide dashboard
+- Manage NGO opportunities
+- Review applications
+- Content moderation
+- User management
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit changes (`git commit -m 'Add AmazingFeature'`)
+4. Push to branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 👥 Team
+
+**Repository**: https://github.com/hackmatez11/EcoMentor02
+
+---
+
+**Built with ❤️ for a sustainable future** 🌍
 
 
